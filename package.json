@@ -23,6 +23,7 @@
     "gray-matter": "^4.0.3"
   },
   "overrides": {
-    "js-yaml": "^4.3.0"
+    "js-yaml": "^4.3.0",
+    "css-what": "^8.1.0"
   }
 }
