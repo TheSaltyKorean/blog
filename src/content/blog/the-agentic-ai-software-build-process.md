@@ -5,6 +5,7 @@ categories: [building, ai]
 tags: [claude-code, agentic-ai, methodology, salty-poker]
 author: "Randy Walker"
 meta_description: "How a group of AI sessions turns my requests into tested changes on salty.poker, and the rules that keep me in charge."
+post_image: /assets/images/blog/the-agentic-ai-software-build-process.webp
 permalink: "/the-agentic-ai-software-build-process/"
 ---
 
